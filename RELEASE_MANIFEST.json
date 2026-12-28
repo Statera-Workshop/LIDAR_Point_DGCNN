@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "li_dgcnn_model.pth",
+      "run": "li_dgcnn",
+      "sha256": "feba15432a3d8f2038951e68e17d129ee2b9d0be79a645b7f1691794bf995761",
+      "mb": 2.5
+    }
+  ]
+}
